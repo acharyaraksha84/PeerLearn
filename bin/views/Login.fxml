@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1"
+            xmlns="http://javafx.com/javafx/21"
+            fx:controller="LoginController"
+            style="-fx-background-color: linear-gradient(to bottom, #7b6df6ff, #6960d2ff);">
+
+    <VBox alignment="CENTER" spacing="20"
+          layoutX="0" layoutY="0"
+          prefWidth="600"
+          prefHeight="400"
+          AnchorPane.topAnchor="0"
+          AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.rightAnchor="0">
+
+        <!-- White Card -->
+        <VBox alignment="CENTER" spacing="15" prefWidth="300" prefHeight="350"
+              style="-fx-background-color: white; -fx-background-radius: 20; -fx-padding: 30; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20, 0, 0, 5);">
+
+            <Label text="PeerLearn Login"
+                   style="-fx-text-fill: #453d98ff;">
+                <font>
+                    <Font size="24"/>
+                </font>
+            </Label>
+
+            <TextField fx:id="emailField" promptText="Email"
+                       style="-fx-background-radius: 10; -fx-padding:10;" />
+
+            <PasswordField fx:id="passwordField" promptText="Password"
+                           style="-fx-background-radius: 10; -fx-padding:10;" />
+
+            <Button fx:id="loginButton" text="Login"
+                    onAction="#login"
+                    style="-fx-background-color: #453d98ff; -fx-text-fill: white; -fx-background-radius: 12;
+                           -fx-padding: 10 20; -fx-font-size: 14;" />
+
+            <Button text="Create Account"
+                    onAction="#openRegister"
+                    style="-fx-background-color: transparent; -fx-text-fill: #453d98ff; -fx-font-size: 14;" />
+
+            <Label fx:id="errorLabel"
+                   textFill="red"
+                   style="-fx-font-size: 12;" />
+
+        </VBox>
+
+    </VBox>
+
+</AnchorPane>

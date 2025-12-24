@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="12" alignment="CENTER">
+    <Label text="Welcome to PeerLearn!" style="-fx-font-size:20px"/>
+    <Label text="Use the sidebar to navigate."/>
+</VBox>

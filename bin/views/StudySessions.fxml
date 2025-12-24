@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="StudySessionsController" spacing="8" alignment="TOP_CENTER">
+    <Label text="Study Sessions" style="-fx-font-size:18px"/>
+    <ListView fx:id="sessionsList" prefWidth="520" prefHeight="200"/>
+    <HBox spacing="8">
+        <Button text="Schedule Session" onAction="#openSchedule"/>
+        <Button text="Refresh" onAction="#refresh"/>
+    </HBox>
+    <Label fx:id="statusLabel"/>
+</VBox>

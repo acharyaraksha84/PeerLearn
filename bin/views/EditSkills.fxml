@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="EditSkillsController" spacing="8" alignment="TOP_CENTER">
+    <Label text="Edit your skills" style="-fx-font-size:18px"/>
+    <ChoiceBox fx:id="subjectChoice" prefWidth="300"/>
+    <Slider fx:id="skillSlider" min="1" max="10" showTickLabels="true" showTickMarks="true" majorTickUnit="1"/>
+    <Slider fx:id="interestSlider" min="1" max="10" showTickLabels="true" showTickMarks="true" majorTickUnit="1"/>
+    <Button text="Save" onAction="#saveSkill"/>
+    <Label fx:id="statusLabel"/>
+</VBox>

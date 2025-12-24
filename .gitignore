@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+
+# JavaFX / Java
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+*.env

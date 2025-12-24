@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="RegisterController">
+
+    <children>
+        <VBox spacing="12" layoutX="50" layoutY="40" prefWidth="300">
+
+            <Label text="Register New Student" style="-fx-font-size: 20px;"/>
+
+            <TextField fx:id="nameField" promptText="Full Name"/>
+            <TextField fx:id="emailField" promptText="Email"/>
+            <TextField fx:id="deptField" promptText="Department"/>
+            <TextField fx:id="yearField" promptText="Year (1-4)"/>
+            <PasswordField fx:id="passwordField" promptText="Password"/>
+
+            <Button text="Register" onAction="#register"/>
+            <Label fx:id="statusLabel"/>
+
+            <Button text="Back to Login" onAction="#goLogin"/>
+
+        </VBox>
+    </children>
+</AnchorPane>

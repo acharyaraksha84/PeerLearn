@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="DashboardController">
+    <left>
+        <VBox fx:id="sidebar" spacing="8" style="-fx-background-color:#2b2f4a;" prefWidth="200">
+            <padding><Insets top="12" right="8" bottom="8" left="8"/></padding>
+            <Label text="PeerLearn" style="-fx-text-fill: white; -fx-font-size:18px;"/>
+            <Button text="Home" onAction="#showHome" maxWidth="Infinity"/>
+            <Button text="Edit Skills" onAction="#showEditSkills" maxWidth="Infinity"/>
+            <Button text="Find Matches" onAction="#showFindMatches" maxWidth="Infinity"/>
+            <Button text="Match Requests" onAction="#showRequests" maxWidth="Infinity"/>
+            <Button text="Notifications" onAction="#showNotifications" maxWidth="Infinity"/>
+            <Button text="Study Sessions" onAction="#showSessions" maxWidth="Infinity"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#logout" maxWidth="Infinity" style="-fx-background-color:#a33; -fx-text-fill:white;"/>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea" />
+    </center>
+</BorderPane>

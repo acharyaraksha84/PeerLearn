@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="RequestsController"
+            style="-fx-background-color: linear-gradient(to bottom, #6a5af9, #3c2cff);">
+
+    <VBox alignment="CENTER" spacing="20"
+          AnchorPane.topAnchor="0"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.rightAnchor="0"
+          AnchorPane.bottomAnchor="0">
+
+        <!-- White Card -->
+        <VBox spacing="15" alignment="CENTER" prefWidth="400"
+              style="-fx-background-color: white; -fx-background-radius: 20;
+                     -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20,0,0,5);">
+
+            <Label text="Incoming Match Requests">
+                <font><Font size="22"/></font>
+            </Label>
+
+            <ListView fx:id="requestsList"
+                      prefHeight="250"
+                      style="-fx-background-radius: 10;" />
+
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Accept"
+                        onAction="#acceptSelected"
+                        style="-fx-background-color:#28a745; -fx-text-fill:white;
+                               -fx-background-radius:10; -fx-padding: 8 20;"/>
+
+                <Button text="Decline"
+                        onAction="#declineSelected"
+                        style="-fx-background-color:#dc3545; -fx-text-fill:white;
+                               -fx-background-radius:10; -fx-padding: 8 20;"/>
+            </HBox>
+
+            <Button text="Refresh"
+                    onAction="#refresh"
+                    style="-fx-background-color:#3c2cff; -fx-text-fill:white;
+                           -fx-background-radius:10; -fx-padding: 8 20;"/>
+
+            <Label fx:id="statusLabel"
+                   textFill="red"
+                   style="-fx-font-size: 14;"/>
+
+        </VBox>
+
+    </VBox>
+
+</AnchorPane>
